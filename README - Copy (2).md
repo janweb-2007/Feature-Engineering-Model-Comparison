@@ -1,0 +1,2 @@
+# Feature-Engineering-Model-Comparison
+Feature Engineering, Model Optimization and Performance Comparison — AI/ML Internship Task 2 at MainCrafts Technology. Trained and compared three regression models (Linear Regression, Ridge Regression, Decision Tree) on the California Housing Dataset. Includes feature scaling, model evaluation using RMSE, MAE and R2 Score, and best model selection with justification. Built using Python, scikit-learn, pandas, matplotlib and Jupyter Notebook.
